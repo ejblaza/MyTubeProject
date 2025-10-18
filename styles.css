@@ -1,0 +1,209 @@
+/* Styles for throughout website */
+body {
+  background: rgb(15, 15, 15);
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+main {
+  margin: 0 30px;
+}
+
+nav {
+  margin-top: 15px;
+}
+
+.navLink {
+  padding: 0 10px 0 0;
+  font-weight: bold;
+}
+
+.navLink:link {
+  color: white;
+  background-color: transparent;
+  text-decoration: none;
+}
+
+.navLink:visited {
+  color: white;
+  background-color: transparent;
+  text-decoration: none;
+}
+
+.navLink:hover {
+  color: white;
+  background-color: transparent;
+  text-decoration: underline;
+}
+
+.navLink:active {
+  color: red;
+  background-color: transparent;
+  text-decoration: underline;
+}
+
+.upload.navLink {
+  background: red;
+  border: 1px solid white;
+  border-radius: 5px;
+  text-decoration: 0;
+  padding: 5px 10px;
+  float: right;
+}
+
+.upload.navLink:active {
+  color: white;
+}
+
+.tube {
+  background: red;
+  border: 1px solid white;
+  border-radius: 5px;
+  text-decoration: 0;
+  padding: 5px 10px;
+}
+
+td {
+  width: 30%;
+  vertical-align: top;
+  padding: 0 30px 15px;
+}
+
+a.videoLink img {
+  width: 100%;
+  padding-bottom: 5px;
+}
+
+img:hover {
+  animation-name: hoverThumbnail;
+  animation-duration: 0.5s;
+  animation-iteration-count: 1;
+  animation-fill-mode: forwards;
+}
+
+img:not(:hover) {
+  animation-name: offThumbnail;
+  animation-duration: 0.5s;
+  animation-iteration-count: 1;
+}
+
+@keyframes hoverThumbnail {
+  0% {
+    width: 100%;
+  }
+  100% {
+    width: 103%;
+  }
+}
+
+@keyframes offThumbnail {
+  0% {
+    width: 103%;
+  }
+  100% {
+    width: 100%;
+  }
+}
+
+.videoLink:link {
+  color: white;
+  background-color: transparent;
+  text-decoration: none;
+}
+
+.videoLink:visited {
+  color: white;
+  background-color: transparent;
+  text-decoration: none;
+}
+
+.videoLink:hover {
+  color: white;
+  background-color: transparent;
+  text-decoration: underline;
+}
+
+.videoLink:active {
+  color: red;
+  background-color: transparent;
+  text-decoration: underline;
+}
+
+footer {
+  margin: 0 0;
+}
+
+/* Styles for Video pages */
+iframe {
+  min-width: 558px;
+  min-height: 315px;
+}
+
+h3 {
+  margin: 8px 0 1em;
+}
+
+.description {
+  border: 1px solid rgb(100, 100, 100);
+  border-radius: 5px;
+  padding: 15px;
+  min-width: 558px;
+  width: 50%;
+  margin-bottom: 15%;
+}
+
+h4 {
+  margin: 0 0 25px;
+}
+
+/* Styles for Form page */
+form {
+  line-height: 1.5;
+}
+
+.formTitle {
+  text-decoration: underline;
+  text-align: center;
+  padding: 10px 0 0;
+}
+
+label,
+.privacyLabel {
+  font-weight: bold;
+}
+
+.box {
+  background-color: rgb(100, 100, 100);
+  color: white;
+}
+
+.box::placeholder {
+  color: white;
+}
+
+.filebox::file-selector-button {
+  background-color: rgb(100, 100, 100);
+  color: white;
+}
+
+.filebox::file-selector-button:hover {
+  background-color: gray;
+}
+
+.selector:hover {
+  background-color: gray;
+}
+
+.radio:hover {
+  text-decoration: underline;
+}
+
+.submit {
+  background-color: red;
+  color: white;
+  font-weight: bold;
+  border: 1px solid white;
+  border-radius: 5px;
+  margin-bottom: 30px;
+  padding: 5px 10px;
+}

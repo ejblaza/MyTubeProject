@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MyTube - Upload Video</title>
+    <link rel="stylesheet" href="styles.css" type="text/css" />
+  </head>
+
+  <body>
+    <main>
+      <nav>
+        <a href="./index.html" class="navLink">Home</a>
+        <a href="./pages/cars.html" class="navLink">Cars</a>
+        <a href="./pages/gaming.html" class="navLink">Gaming</a>
+        <a href="./pages/sports.html" class="navLink">Sports</a>
+        <a href="./form.html" class="upload navLink">Upload Video</a>
+      </nav>
+
+      <form action="/">
+        <h1 class="formTitle">Add New Video</h1>
+
+        <label for="videoTitle">Video Title</label><br />
+        <input
+          type="text"
+          id="videoTitle"
+          name="videoTitle"
+          placeholder="Title of Video"
+          class="box"
+          required
+        />
+        <br /><br />
+
+        <label for="description">Description</label><br />
+        <textarea
+          name="description"
+          id="description"
+          cols="50"
+          rows="8"
+          placeholder="Describe your video!"
+          class="box"
+          required
+        ></textarea>
+        <br /><br />
+
+        <label for="videoThumbnail">Video Thumbnail</label><br />
+        <input
+          type="file"
+          id="videoThumbnail"
+          name="videoThumbnail"
+          class="filebox"
+          required
+        />
+        <br /><br />
+
+        <label for="videoFile">Video File</label><br />
+        <input
+          type="file"
+          id="videoFile"
+          name="videoFile"
+          class="filebox"
+          required
+        />
+        <br /><br />
+
+        <select name="collection" id="collection" class="box selector" required>
+          <option value="" disabled selected>
+            --Choose MyTube Collection--
+          </option>
+          <option value="cars">Cars</option>
+          <option value="gaming">Gaming</option>
+          <option value="sports">Sports</option>
+        </select>
+        <br /><br />
+
+        <div class="privacyLabel">Video Privacy</div>
+        <label for="public" class="radio">
+          <input type="radio" id="public" name="videoPrivacy" />
+          Public
+        </label>
+
+        <label for="private" class="radio">
+          <input type="radio" id="private" name="videoPrivacy" />
+          Private
+        </label>
+        <br /><br /><br />
+
+        <input type="submit" value="Upload to MyTube" class="submit" />
+      </form>
+    </main>
+
+    <footer>
+      <hr />
+      &copy; Copyright
+    </footer>
+  </body>
+</html>
